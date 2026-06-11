@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lamp &amp; Bulb</string>
+    <string name="title_tests">Test Report</string>
+
+    <string name="bulb_icon">💡</string>
+
+    <string name="btn_turn_on">Turn on</string>
+    <string name="btn_turn_off">Turn off</string>
+    <string name="btn_brighten">Brighten +</string>
+    <string name="btn_dim">Dim −</string>
+    <string name="btn_replace">Replace bulb</string>
+    <string name="btn_run_tests">Run tests</string>
+
+    <string name="status_lamp">Lamp: %1$s</string>
+    <string name="status_intensity">Intensity: %1$d / 10</string>
+    <string name="status_bulb">Bulb: %1$s</string>
+    <string name="status_shining">Shining: %1$s</string>
+
+    <string name="state_on">ON</string>
+    <string name="state_off">OFF</string>
+    <string name="state_burned">BURNED</string>
+    <string name="state_ok">OK</string>
+    <string name="state_yes">YES</string>
+    <string name="state_no">NO</string>
+
+    <string name="msg_welcome">The lamp is off. Press Turn on to start.</string>
+    <string name="msg_turned_on">Lamp turned on.</string>
+    <string name="msg_turned_off">Lamp turned off.</string>
+    <string name="msg_needs_on">The lamp is off — turn it on first.</string>
+    <string name="msg_intensity_now">Intensity is now %1$d.</string>
+    <string name="msg_bulb_burned_out">Intensity exceeded 10 — the bulb burned out!</string>
+    <string name="msg_dimmed_off">Dimmed to 0 — the lamp turned off.</string>
+    <string name="msg_replaced">Bulb replaced with a new one.</string>
+    <string name="msg_replace_failed">Cannot replace the bulb while the lamp is on.</string>
+    <string name="msg_burned_no_light">The bulb is burned — no light. Replace the bulb.</string>
+</resources>
