@@ -1,9 +1,10 @@
 package com.mertyilmaz.lab2;
 
 /*
- * Introduction to Mobile Systems — Lab 2
- * Student: Hasan Yilmaz
+ * Name: Hasan Yilmaz
  * Student ID: 56505
+ * Lab: 2
+ * Course: Introduction to Mobile Systems
  */
 
 import android.content.Intent;
