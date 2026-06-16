@@ -1,5 +1,12 @@
 # Lab 2 — Lamp & Bulb (Android, Java)
 
+- **Course:** Introduction to Mobile Systems
+- **Lab number:** 2
+- **Student:** Hasan Yilmaz
+- **Student ID:** 56505
+
+**Description:** An Android app (Java) implementing the `Lamp` and `Bulb` classes with the exact required API and full state-consistency rules (a burned bulb never shines, dimming to zero turns everything off, exceeding intensity 10 burns the bulb). It also includes an in-app test mechanism that checks all 7 mandatory scenarios and reports PASS/FAIL both in a scrollable screen and in Logcat. An interactive demo screen lets the user try every rule by hand.
+
 Android Studio project (Java) implementing **Task 1** (`Lamp` and `Bulb` classes with the exact required API) and **Task 2** (an in-app test mechanism that verifies all mandatory scenarios and reports PASS/FAIL both in the UI and in Logcat).
 
 ## Task 1 — classes
